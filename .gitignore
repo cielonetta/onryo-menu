@@ -1,0 +1,7 @@
+*.o
+*.bin
+*.elf
+menu/font.h
+menu/hook_blob.h
+menu/shots/
+dump/
